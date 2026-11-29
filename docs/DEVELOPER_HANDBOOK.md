@@ -2579,3 +2579,13 @@ git blame -L 10,25 file.py
 
 ---
 
+### `git show`
+
+**Purpose:** Show various types of objects (commits, tags)
+
+```bash
+git show HEAD
+```
+
+---
+
