@@ -943,3 +943,13 @@ shasum -a 512 image.iso
 
 ---
 
+### `openssl`
+
+**Description:** OpenSSL command line tool for certificates and encryption
+
+```bash
+openssl rand -hex 32
+```
+
+---
+
