@@ -182,3 +182,13 @@ which python3
 
 ---
 
+### `whereis`
+
+**Description:** locate the binary, source, and manual files
+
+```bash
+whereis git
+```
+
+---
+
