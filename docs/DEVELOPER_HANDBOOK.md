@@ -1483,3 +1483,13 @@ ab -n 1000 -c 10 http://localhost/
 
 ---
 
+### `siege`
+
+**Description:** HTTP load testing and benchmarking utility
+
+```bash
+siege -c 20 -t 30s http://localhost/
+```
+
+---
+
