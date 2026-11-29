@@ -2539,3 +2539,13 @@ git stash push -m 'wip'
 
 ---
 
+### `git stash pop`
+
+**Purpose:** Apply top stash and drop from stash stack
+
+```bash
+git stash pop
+```
+
+---
+
