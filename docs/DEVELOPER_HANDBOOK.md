@@ -693,3 +693,13 @@ npm test | tee test.log
 
 ---
 
+### `xargs`
+
+**Description:** build and execute command lines from standard input
+
+```bash
+find . -name '*.tmp' | xargs rm
+```
+
+---
+
