@@ -893,3 +893,13 @@ valgrind --leak-check=full ./app
 
 ---
 
+### `gdb`
+
+**Description:** the GNU Debugger
+
+```bash
+gdb --args ./binary arg1
+```
+
+---
+
