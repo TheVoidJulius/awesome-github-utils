@@ -5559,3 +5559,13 @@ if any(x > 10 for x in items): do_something()
 
 ---
 
+### Python Idiom: `all`
+
+**Description:** Return True if all elements of iterable are true
+
+```python
+if all(isinstance(x, int) for x in items): validate()
+```
+
+---
+
