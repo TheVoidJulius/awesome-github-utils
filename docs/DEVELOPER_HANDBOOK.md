@@ -1503,3 +1503,13 @@ wrk -t4 -c100 -d30s http://localhost/
 
 ---
 
+### `logrotate`
+
+**Description:** rotates, compresses, and mails system logs
+
+```bash
+logrotate -f /etc/logrotate.conf
+```
+
+---
+
