@@ -2143,3 +2143,13 @@ ninja -C build
 
 ---
 
+### `gcc`
+
+**Description:** GNU project C and C++ compiler
+
+```bash
+gcc -O3 -Wall main.c -o app
+```
+
+---
+
