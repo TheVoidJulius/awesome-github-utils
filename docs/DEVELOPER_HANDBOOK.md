@@ -1933,3 +1933,13 @@ last -n 10
 
 ---
 
+### `lastlog`
+
+**Description:** reports the most recent login of all users
+
+```bash
+lastlog -u deploy
+```
+
+---
+
