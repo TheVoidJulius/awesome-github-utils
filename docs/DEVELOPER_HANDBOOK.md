@@ -2043,3 +2043,13 @@ od -c text.txt
 
 ---
 
+### `strings`
+
+**Description:** print the sequences of printable characters in files
+
+```bash
+strings ./compiled_bin | grep -i pass
+```
+
+---
+
