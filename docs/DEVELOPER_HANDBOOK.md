@@ -2163,3 +2163,13 @@ g++ -std=c++20 main.cpp -o app
 
 ---
 
+### `clang`
+
+**Description:** Clang C, C++, and Objective-C compiler
+
+```bash
+clang -Weverything main.c
+```
+
+---
+
