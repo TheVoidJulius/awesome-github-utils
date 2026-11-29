@@ -773,3 +773,13 @@ dmesg -T | grep error
 
 ---
 
+### `lsof`
+
+**Description:** list open files and socket listeners
+
+```bash
+lsof -i :8080
+```
+
+---
+
