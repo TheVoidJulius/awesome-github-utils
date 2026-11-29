@@ -963,3 +963,13 @@ gpg --gen-key
 
 ---
 
+### `file`
+
+**Description:** determine file type by inspection of magic bytes
+
+```bash
+file unknown_blob
+```
+
+---
+
