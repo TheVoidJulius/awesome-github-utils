@@ -82,3 +82,13 @@ rm -rf tmp/scratch
 
 ---
 
+### `touch`
+
+**Description:** change file timestamps or create empty file
+
+```bash
+touch .env.local
+```
+
+---
+
