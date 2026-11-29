@@ -1103,3 +1103,13 @@ comm -12 sortedA sortedB
 
 ---
 
+### `cmp`
+
+**Description:** compare two files byte by byte
+
+```bash
+cmp file1.bin file2.bin
+```
+
+---
+
