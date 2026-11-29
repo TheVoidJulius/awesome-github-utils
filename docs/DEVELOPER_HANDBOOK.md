@@ -2609,3 +2609,13 @@ git clean -fd
 
 ---
 
+### `git remote`
+
+**Purpose:** Manage set of tracked repositories
+
+```bash
+git remote -v
+```
+
+---
+
