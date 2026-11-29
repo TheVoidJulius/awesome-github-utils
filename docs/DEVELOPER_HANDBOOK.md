@@ -1143,3 +1143,13 @@ man ls | col -b > ls_man.txt
 
 ---
 
+### `column`
+
+**Description:** columnate lists
+
+```bash
+column -t -s',' data.csv
+```
+
+---
+
