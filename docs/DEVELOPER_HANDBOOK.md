@@ -1183,3 +1183,13 @@ tr '[:lower:]' '[:upper:]' < input.txt
 
 ---
 
+### `yes`
+
+**Description:** output a string repeatedly until killed
+
+```bash
+yes | make config
+```
+
+---
+
