@@ -1513,3 +1513,13 @@ logrotate -f /etc/logrotate.conf
 
 ---
 
+### `chroot`
+
+**Description:** run command or interactive shell with special root directory
+
+```bash
+chroot /jail /bin/sh
+```
+
+---
+
