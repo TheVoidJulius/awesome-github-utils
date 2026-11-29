@@ -562,3 +562,13 @@ alias ll='ls -la'
 
 ---
 
+### `export`
+
+**Description:** set an environment variable
+
+```bash
+export NODE_ENV=production
+```
+
+---
+
