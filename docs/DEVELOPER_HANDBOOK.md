@@ -1523,3 +1523,13 @@ chroot /jail /bin/sh
 
 ---
 
+### `sync`
+
+**Description:** synchronize cached writes to persistent storage
+
+```bash
+sync
+```
+
+---
+
