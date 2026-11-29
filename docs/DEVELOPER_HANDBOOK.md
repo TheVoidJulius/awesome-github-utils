@@ -4017,3 +4017,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 201 - Created
+
+**Meaning:** Request succeeded and led to resource creation.
+
+---
+
