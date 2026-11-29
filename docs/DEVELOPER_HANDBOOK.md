@@ -1173,3 +1173,13 @@ unexpand -t 4 input.py
 
 ---
 
+### `tr`
+
+**Description:** translate or delete characters
+
+```bash
+tr '[:lower:]' '[:upper:]' < input.txt
+```
+
+---
+
