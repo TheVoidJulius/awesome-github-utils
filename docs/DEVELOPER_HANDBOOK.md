@@ -2399,3 +2399,13 @@ git add -A
 
 ---
 
+### `git commit`
+
+**Purpose:** Record changes to the repository
+
+```bash
+git commit -m 'feat: message'
+```
+
+---
+
