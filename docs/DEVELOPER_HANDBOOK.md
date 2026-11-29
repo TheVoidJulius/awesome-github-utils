@@ -312,3 +312,13 @@ pkill -f 'worker'
 
 ---
 
+### `tar`
+
+**Description:** an archiving utility for tar.gz bundles
+
+```bash
+tar -czvf archive.tar.gz src/
+```
+
+---
+
