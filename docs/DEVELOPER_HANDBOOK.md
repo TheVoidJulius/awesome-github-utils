@@ -873,3 +873,13 @@ strace -c python script.py
 
 ---
 
+### `ltrace`
+
+**Description:** a library call tracer
+
+```bash
+ltrace ./binary
+```
+
+---
+
