@@ -1633,3 +1633,13 @@ mkswap /swapfile
 
 ---
 
+### `swapon`
+
+**Description:** enable devices and files for paging and swapping
+
+```bash
+swapon /swapfile
+```
+
+---
+
