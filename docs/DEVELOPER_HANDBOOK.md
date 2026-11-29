@@ -1573,3 +1573,13 @@ parted /dev/sda print
 
 ---
 
+### `lsblk`
+
+**Description:** list information about all available block devices
+
+```bash
+lsblk -f
+```
+
+---
+
