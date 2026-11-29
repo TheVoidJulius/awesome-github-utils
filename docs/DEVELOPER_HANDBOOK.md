@@ -132,3 +132,13 @@ tail -f /var/log/syslog
 
 ---
 
+### `less`
+
+**Description:** view file contents with backward pagination
+
+```bash
+less README.md
+```
+
+---
+
