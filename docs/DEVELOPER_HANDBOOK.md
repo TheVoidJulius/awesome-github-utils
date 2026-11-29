@@ -863,3 +863,13 @@ tcpdump -i any port 80
 
 ---
 
+### `strace`
+
+**Description:** trace system calls and signals
+
+```bash
+strace -c python script.py
+```
+
+---
+
