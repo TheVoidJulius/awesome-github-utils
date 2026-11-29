@@ -1673,3 +1673,13 @@ modprobe br_netfilter
 
 ---
 
+### `lsmod`
+
+**Description:** show the status of modules in the Linux Kernel
+
+```bash
+lsmod
+```
+
+---
+
