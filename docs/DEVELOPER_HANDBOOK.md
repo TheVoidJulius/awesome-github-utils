@@ -1943,3 +1943,13 @@ lastlog -u deploy
 
 ---
 
+### `wall`
+
+**Description:** write a message to all users on the terminal
+
+```bash
+wall 'System rebooting in 5m'
+```
+
+---
+
