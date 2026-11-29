@@ -282,3 +282,13 @@ ps aux | grep node
 
 ---
 
+### `kill`
+
+**Description:** send a termination signal to a process
+
+```bash
+kill -9 1234
+```
+
+---
+
