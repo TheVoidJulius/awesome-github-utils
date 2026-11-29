@@ -1353,3 +1353,13 @@ wait $PID
 
 ---
 
+### `screen`
+
+**Description:** multiplex several virtual consoles over one physical terminal
+
+```bash
+screen -S dev
+```
+
+---
+
