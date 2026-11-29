@@ -1193,3 +1193,13 @@ yes | make config
 
 ---
 
+### `seq`
+
+**Description:** print a sequence of numbers
+
+```bash
+seq 1 10
+```
+
+---
+
