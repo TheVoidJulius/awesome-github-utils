@@ -683,3 +683,13 @@ patch -p1 < fix.patch
 
 ---
 
+### `tee`
+
+**Description:** read from standard input and write to standard output and files
+
+```bash
+npm test | tee test.log
+```
+
+---
+
