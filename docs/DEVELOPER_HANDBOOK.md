@@ -452,3 +452,13 @@ traceroute github.com
 
 ---
 
+### `dig`
+
+**Description:** DNS lookup utility
+
+```bash
+dig +short github.com A
+```
+
+---
+
