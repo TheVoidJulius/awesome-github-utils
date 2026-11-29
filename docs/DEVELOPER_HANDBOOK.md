@@ -2469,3 +2469,13 @@ git switch -c new-feature
 
 ---
 
+### `git restore`
+
+**Purpose:** Restore working tree files from index or commit
+
+```bash
+git restore --staged file.py
+```
+
+---
+
