@@ -2073,3 +2073,13 @@ objdump -d ./main
 
 ---
 
+### `readelf`
+
+**Description:** display information about ELF files
+
+```bash
+readelf -h ./binary
+```
+
+---
+
