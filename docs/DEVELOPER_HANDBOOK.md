@@ -1453,3 +1453,13 @@ jq '.name' package.json
 
 ---
 
+### `yq`
+
+**Description:** command-line YAML/XML/JSON processor
+
+```bash
+yq '.version' docker-compose.yml
+```
+
+---
+
