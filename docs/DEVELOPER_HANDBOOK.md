@@ -1283,3 +1283,13 @@ sleep 2
 
 ---
 
+### `timeout`
+
+**Description:** run a command with a time limit
+
+```bash
+timeout 10s curl http://slow.com
+```
+
+---
+
