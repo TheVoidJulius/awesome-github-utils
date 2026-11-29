@@ -1733,3 +1733,13 @@ lscpu
 
 ---
 
+### `lshw`
+
+**Description:** list hardware information
+
+```bash
+lshw -short
+```
+
+---
+
