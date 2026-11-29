@@ -1853,3 +1853,13 @@ usermod -aG sudo deploy
 
 ---
 
+### `userdel`
+
+**Description:** delete a user account and related files
+
+```bash
+userdel -r temp_user
+```
+
+---
+
