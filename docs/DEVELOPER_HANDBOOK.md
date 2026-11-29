@@ -1083,3 +1083,13 @@ join -t',' file1.csv file2.csv
 
 ---
 
+### `paste`
+
+**Description:** merge lines of files
+
+```bash
+paste -d',' names.txt ages.txt
+```
+
+---
+
