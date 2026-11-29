@@ -853,3 +853,13 @@ nmap -sV -p 80,443 target.com
 
 ---
 
+### `tcpdump`
+
+**Description:** dump traffic on a network
+
+```bash
+tcpdump -i any port 80
+```
+
+---
+
