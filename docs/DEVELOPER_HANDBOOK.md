@@ -2519,3 +2519,13 @@ git revert HEAD
 
 ---
 
+### `git cherry-pick`
+
+**Purpose:** Apply the changes introduced by some existing commits
+
+```bash
+git cherry-pick <sha>
+```
+
+---
+
