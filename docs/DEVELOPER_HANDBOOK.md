@@ -2419,3 +2419,13 @@ git push origin main
 
 ---
 
+### `git pull`
+
+**Purpose:** Fetch from and integrate with another repository
+
+```bash
+git pull --rebase origin main
+```
+
+---
+
