@@ -4125,3 +4125,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### REST Principle #22
+
+Ensure idempotent operations are preserved across PUT and DELETE specifications.
+
+---
+
