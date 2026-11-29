@@ -492,3 +492,13 @@ uname -a
 
 ---
 
+### `hostname`
+
+**Description:** show or set the system host name
+
+```bash
+hostname -I
+```
+
+---
+
