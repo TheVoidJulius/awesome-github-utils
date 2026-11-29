@@ -643,3 +643,13 @@ sort -k2,2 -n data.txt
 
 ---
 
+### `uniq`
+
+**Description:** report or omit repeated lines
+
+```bash
+sort names.txt | uniq -c
+```
+
+---
+
