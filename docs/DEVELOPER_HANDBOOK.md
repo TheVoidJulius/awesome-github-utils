@@ -1263,3 +1263,13 @@ true
 
 ---
 
+### `false`
+
+**Description:** do nothing, unsuccessfully
+
+```bash
+false
+```
+
+---
+
