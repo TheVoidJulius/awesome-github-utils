@@ -703,3 +703,13 @@ find . -name '*.tmp' | xargs rm
 
 ---
 
+### `history`
+
+**Description:** GNU History Library command log
+
+```bash
+history | grep docker
+```
+
+---
+
