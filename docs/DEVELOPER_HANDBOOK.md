@@ -572,3 +572,13 @@ export NODE_ENV=production
 
 ---
 
+### `env`
+
+**Description:** run a program in a modified environment
+
+```bash
+env | grep PATH
+```
+
+---
+
