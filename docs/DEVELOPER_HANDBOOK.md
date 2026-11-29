@@ -102,3 +102,13 @@ cat header.txt body.txt
 
 ---
 
+### `tac`
+
+**Description:** concatenate and print files in reverse
+
+```bash
+tac access.log | head -n 20
+```
+
+---
+
