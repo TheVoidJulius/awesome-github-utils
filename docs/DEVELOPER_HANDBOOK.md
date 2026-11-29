@@ -1833,3 +1833,13 @@ ipcrm -m 1234
 
 ---
 
+### `useradd`
+
+**Description:** create a new user or update default new user information
+
+```bash
+useradd -m -s /bin/bash deploy
+```
+
+---
+
