@@ -4023,3 +4023,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 202 - Accepted
+
+**Meaning:** Request accepted for processing, but processing not completed.
+
+---
+
