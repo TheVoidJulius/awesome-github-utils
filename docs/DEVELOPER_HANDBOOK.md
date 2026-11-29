@@ -2103,3 +2103,13 @@ strip --strip-all ./binary
 
 ---
 
+### `ar`
+
+**Description:** create, modify, and extract from static archives
+
+```bash
+ar rcs libutil.a helper.o
+```
+
+---
+
