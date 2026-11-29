@@ -4005,3 +4005,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 101 - Switching Protocols
+
+**Meaning:** Requester asked server to switch protocols (e.g. WebSocket).
+
+---
+
