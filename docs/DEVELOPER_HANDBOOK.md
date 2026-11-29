@@ -1663,3 +1663,13 @@ sysctl -p
 
 ---
 
+### `modprobe`
+
+**Description:** add and remove modules from the Linux Kernel
+
+```bash
+modprobe br_netfilter
+```
+
+---
+
