@@ -723,3 +723,13 @@ watch -n 1 'nvidia-smi'
 
 ---
 
+### `crontab`
+
+**Description:** maintain crontab files for individual users
+
+```bash
+crontab -e
+```
+
+---
+
