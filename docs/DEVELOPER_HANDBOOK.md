@@ -4095,3 +4095,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 429 - Too Many Requests
+
+**Meaning:** User sent too many requests in given amount of time (rate limit).
+
+---
+
