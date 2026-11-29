@@ -653,3 +653,13 @@ sort names.txt | uniq -c
 
 ---
 
+### `wc`
+
+**Description:** print newline, word, and byte counts for each file
+
+```bash
+wc -l main.py
+```
+
+---
+
