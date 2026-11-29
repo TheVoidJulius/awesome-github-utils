@@ -2003,3 +2003,13 @@ systemctl status rsyslog
 
 ---
 
+### `logcat`
+
+**Description:** command line tool for reading Android log streams
+
+```bash
+logcat *:E
+```
+
+---
+
