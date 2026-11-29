@@ -1233,3 +1233,13 @@ echo 'scale=4; 22/7' | bc
 
 ---
 
+### `expr`
+
+**Description:** evaluate expressions
+
+```bash
+expr 5 + 3
+```
+
+---
+
