@@ -1753,3 +1753,13 @@ dmidecode -t bios
 
 ---
 
+### `iostat`
+
+**Description:** report Central Processing Unit and I/O statistics
+
+```bash
+iostat -xz 1 5
+```
+
+---
+
