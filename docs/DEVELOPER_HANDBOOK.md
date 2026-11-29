@@ -1053,3 +1053,13 @@ unlink stale_link
 
 ---
 
+### `split`
+
+**Description:** split a file into pieces
+
+```bash
+split -b 50M large.bin part_
+```
+
+---
+
