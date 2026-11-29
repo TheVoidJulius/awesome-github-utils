@@ -2529,3 +2529,13 @@ git cherry-pick <sha>
 
 ---
 
+### `git stash`
+
+**Purpose:** Stash the changes in a dirty working directory away
+
+```bash
+git stash push -m 'wip'
+```
+
+---
+
