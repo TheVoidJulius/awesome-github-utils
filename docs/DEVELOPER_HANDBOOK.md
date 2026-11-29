@@ -1623,3 +1623,13 @@ dd if=/dev/zero of=swap bs=1M count=1024
 
 ---
 
+### `mkswap`
+
+**Description:** set up a Linux swap area
+
+```bash
+mkswap /swapfile
+```
+
+---
+
