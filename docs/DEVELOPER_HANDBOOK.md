@@ -1823,3 +1823,13 @@ ipcs -m
 
 ---
 
+### `ipcrm`
+
+**Description:** remove IPC resources
+
+```bash
+ipcrm -m 1234
+```
+
+---
+
