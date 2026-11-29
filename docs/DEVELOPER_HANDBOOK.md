@@ -2479,3 +2479,13 @@ git restore --staged file.py
 
 ---
 
+### `git merge`
+
+**Purpose:** Join two or more development histories together
+
+```bash
+git merge --no-ff feature
+```
+
+---
+
