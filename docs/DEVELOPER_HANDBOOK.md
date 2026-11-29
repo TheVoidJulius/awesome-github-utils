@@ -2153,3 +2153,13 @@ gcc -O3 -Wall main.c -o app
 
 ---
 
+### `g++`
+
+**Description:** GNU C++ compiler
+
+```bash
+g++ -std=c++20 main.cpp -o app
+```
+
+---
+
