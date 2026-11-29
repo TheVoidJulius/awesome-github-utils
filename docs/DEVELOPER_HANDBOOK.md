@@ -2173,3 +2173,13 @@ clang -Weverything main.c
 
 ---
 
+### `as`
+
+**Description:** the portable GNU assembler
+
+```bash
+as -o out.o in.s
+```
+
+---
+
