@@ -112,3 +112,13 @@ tac access.log | head -n 20
 
 ---
 
+### `head`
+
+**Description:** output the first part of files
+
+```bash
+head -n 50 data.csv
+```
+
+---
+
