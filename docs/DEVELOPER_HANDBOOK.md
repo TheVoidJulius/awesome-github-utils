@@ -412,3 +412,13 @@ rsync -avz --progress src/ dest/
 
 ---
 
+### `netstat`
+
+**Description:** print network connections and routing tables
+
+```bash
+netstat -tuln
+```
+
+---
+
