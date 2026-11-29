@@ -162,3 +162,13 @@ find . -type f -name '*.py'
 
 ---
 
+### `locate`
+
+**Description:** find files by name using prebuilt database
+
+```bash
+locate nginx.conf
+```
+
+---
+
