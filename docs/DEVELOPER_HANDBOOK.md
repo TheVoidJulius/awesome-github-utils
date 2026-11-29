@@ -2241,3 +2241,9 @@ Use pipeline combinations with `xargs` and `grep` for scalable terminal automati
 
 ---
 
+### Shell Tip #228
+
+Use pipeline combinations with `xargs` and `grep` for scalable terminal automation.
+
+---
+
