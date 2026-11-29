@@ -292,3 +292,13 @@ kill -9 1234
 
 ---
 
+### `killall`
+
+**Description:** kill processes by name
+
+```bash
+killall python
+```
+
+---
+
