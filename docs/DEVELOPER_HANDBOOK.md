@@ -1443,3 +1443,13 @@ envsubst < template.conf > out.conf
 
 ---
 
+### `jq`
+
+**Description:** command-line JSON processor
+
+```bash
+jq '.name' package.json
+```
+
+---
+
