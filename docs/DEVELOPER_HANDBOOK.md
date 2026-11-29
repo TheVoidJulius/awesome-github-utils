@@ -592,3 +592,14 @@ echo $SHELL
 
 ---
 
+### `printf`
+
+**Description:** format and print data
+
+```bash
+printf '%s: %d
+' 'Count' 42
+```
+
+---
+
