@@ -1133,3 +1133,13 @@ fmt -w 72 paragraph.txt
 
 ---
 
+### `col`
+
+**Description:** filter reverse line feeds from input
+
+```bash
+man ls | col -b > ls_man.txt
+```
+
+---
+
