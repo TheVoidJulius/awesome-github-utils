@@ -4035,3 +4035,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 301 - Moved Permanently
+
+**Meaning:** Resource has been assigned new permanent URI.
+
+---
+
