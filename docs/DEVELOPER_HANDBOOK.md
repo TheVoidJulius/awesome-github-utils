@@ -1603,3 +1603,13 @@ mkfs.ext4 /dev/sdb1
 
 ---
 
+### `fsck`
+
+**Description:** check and repair a Linux filesystem
+
+```bash
+fsck -y /dev/sdb1
+```
+
+---
+
