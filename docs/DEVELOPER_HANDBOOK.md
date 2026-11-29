@@ -4029,3 +4029,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 204 - No Content
+
+**Meaning:** Server successfully processed request and is not returning content.
+
+---
+
