@@ -1363,3 +1363,13 @@ screen -S dev
 
 ---
 
+### `tmux`
+
+**Description:** terminal multiplexer
+
+```bash
+tmux new -s session_name
+```
+
+---
+
