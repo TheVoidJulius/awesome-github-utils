@@ -1203,3 +1203,13 @@ seq 1 10
 
 ---
 
+### `shuf`
+
+**Description:** generate random permutations of input lines
+
+```bash
+shuf -n 5 list.txt
+```
+
+---
+
