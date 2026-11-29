@@ -1313,3 +1313,13 @@ python server.py & disown
 
 ---
 
+### `jobs`
+
+**Description:** display status of jobs in the current session
+
+```bash
+jobs -l
+```
+
+---
+
