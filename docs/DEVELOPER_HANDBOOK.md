@@ -222,3 +222,13 @@ chgrp developers script.py
 
 ---
 
+### `df`
+
+**Description:** report file system disk space usage in human format
+
+```bash
+df -h
+```
+
+---
+
