@@ -1113,3 +1113,13 @@ cmp file1.bin file2.bin
 
 ---
 
+### `fold`
+
+**Description:** wrap each input line to fit in specified width
+
+```bash
+fold -w 80 doc.txt
+```
+
+---
+
