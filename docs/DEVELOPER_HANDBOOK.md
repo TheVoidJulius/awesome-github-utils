@@ -4041,3 +4041,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 302 - Found
+
+**Meaning:** Resource resides temporarily under different URI.
+
+---
+
