@@ -1213,3 +1213,13 @@ shuf -n 5 list.txt
 
 ---
 
+### `factor`
+
+**Description:** factor numbers into prime factors
+
+```bash
+factor 2026
+```
+
+---
+
