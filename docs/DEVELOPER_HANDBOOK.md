@@ -1063,3 +1063,13 @@ split -b 50M large.bin part_
 
 ---
 
+### `csplit`
+
+**Description:** split a file into context-determined pieces
+
+```bash
+csplit text.txt '/^Chapter/' '{*}'
+```
+
+---
+
