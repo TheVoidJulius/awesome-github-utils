@@ -5499,3 +5499,13 @@ Ensure idempotent operations are preserved across PUT and DELETE specifications.
 
 ---
 
+### Python Idiom: `enumerate`
+
+**Description:** Iterate over iterable with automatic index counter
+
+```python
+for i, val in enumerate(items): print(i, val)
+```
+
+---
+
