@@ -1913,3 +1913,13 @@ su - deploy
 
 ---
 
+### `visudo`
+
+**Description:** safely edit the sudoers file with syntax validation
+
+```bash
+visudo
+```
+
+---
+
