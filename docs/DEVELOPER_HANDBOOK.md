@@ -823,3 +823,13 @@ route -n
 
 ---
 
+### `iptables`
+
+**Description:** administration tool for IPv4 packet filtering and NAT
+
+```bash
+iptables -L -v -n
+```
+
+---
+
