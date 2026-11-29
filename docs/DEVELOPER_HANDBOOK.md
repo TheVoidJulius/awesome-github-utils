@@ -4101,3 +4101,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 500 - Internal Server Error
+
+**Meaning:** Generic error message when unexpected condition encountered.
+
+---
+
