@@ -2409,3 +2409,13 @@ git commit -m 'feat: message'
 
 ---
 
+### `git push`
+
+**Purpose:** Update remote refs along with associated objects
+
+```bash
+git push origin main
+```
+
+---
+
