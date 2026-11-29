@@ -1493,3 +1493,13 @@ siege -c 20 -t 30s http://localhost/
 
 ---
 
+### `wrk`
+
+**Description:** modern HTTP benchmarking tool
+
+```bash
+wrk -t4 -c100 -d30s http://localhost/
+```
+
+---
+
