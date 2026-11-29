@@ -5519,3 +5519,13 @@ for a, b in zip(list1, list2): process(a, b)
 
 ---
 
+### Python Idiom: `map`
+
+**Description:** Apply function to all items in an iterable
+
+```python
+squares = list(map(lambda x: x**2, numbers))
+```
+
+---
+
