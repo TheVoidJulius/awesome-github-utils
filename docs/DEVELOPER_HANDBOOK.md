@@ -5509,3 +5509,13 @@ for i, val in enumerate(items): print(i, val)
 
 ---
 
+### Python Idiom: `zip`
+
+**Description:** Combine multiple iterables element-wise into tuples
+
+```python
+for a, b in zip(list1, list2): process(a, b)
+```
+
+---
+
