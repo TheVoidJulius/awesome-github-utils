@@ -2459,3 +2459,13 @@ git checkout -b feature/xyz
 
 ---
 
+### `git switch`
+
+**Purpose:** Switch branches modern interface
+
+```bash
+git switch -c new-feature
+```
+
+---
+
