@@ -5569,3 +5569,16 @@ if all(isinstance(x, int) for x in items): validate()
 
 ---
 
+### Python Idiom: `dataclass`
+
+**Description:** Decorator generating special methods for class attributes
+
+```python
+@dataclass
+class User:
+    id: int
+    name: str
+```
+
+---
+
