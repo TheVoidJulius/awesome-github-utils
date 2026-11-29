@@ -2023,3 +2023,13 @@ echo 'test' | xxd
 
 ---
 
+### `hexdump`
+
+**Description:** display file contents in hexadecimal, decimal, octal, or ascii
+
+```bash
+hexdump -C binary.dat
+```
+
+---
+
