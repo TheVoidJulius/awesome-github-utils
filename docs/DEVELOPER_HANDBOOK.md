@@ -833,3 +833,13 @@ iptables -L -v -n
 
 ---
 
+### `ufw`
+
+**Description:** program for managing a netfilter firewall
+
+```bash
+ufw status verbose
+```
+
+---
+
