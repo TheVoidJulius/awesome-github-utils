@@ -953,3 +953,13 @@ openssl rand -hex 32
 
 ---
 
+### `gpg`
+
+**Description:** OpenPGP encryption and signing tool
+
+```bash
+gpg --gen-key
+```
+
+---
+
