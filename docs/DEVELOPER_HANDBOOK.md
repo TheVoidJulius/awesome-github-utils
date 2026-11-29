@@ -743,3 +743,13 @@ echo 'sh backup.sh' | at 02:00
 
 ---
 
+### `systemctl`
+
+**Description:** control the systemd system and service manager
+
+```bash
+systemctl status nginx
+```
+
+---
+
