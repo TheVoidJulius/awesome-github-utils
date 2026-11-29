@@ -2053,3 +2053,13 @@ strings ./compiled_bin | grep -i pass
 
 ---
 
+### `nm`
+
+**Description:** list symbols from object files
+
+```bash
+nm -D libmath.so
+```
+
+---
+
