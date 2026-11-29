@@ -1803,3 +1803,13 @@ pidstat -u 1
 
 ---
 
+### `nicstat`
+
+**Description:** print network interface statistics
+
+```bash
+nicstat 1
+```
+
+---
+
