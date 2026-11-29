@@ -1973,3 +1973,13 @@ mail -s 'Alert' admin@example.com
 
 ---
 
+### `nc`
+
+**Description:** arbitrary TCP and UDP connections and listens (netcat)
+
+```bash
+nc -zv 127.0.0.1 80
+```
+
+---
+
