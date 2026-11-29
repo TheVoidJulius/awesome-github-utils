@@ -2439,3 +2439,13 @@ git fetch --all --prune
 
 ---
 
+### `git branch`
+
+**Purpose:** List, create, or delete branches
+
+```bash
+git branch -vva
+```
+
+---
+
