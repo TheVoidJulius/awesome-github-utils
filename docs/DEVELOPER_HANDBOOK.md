@@ -1563,3 +1563,13 @@ fdisk -l
 
 ---
 
+### `parted`
+
+**Description:** a partition manipulation program
+
+```bash
+parted /dev/sda print
+```
+
+---
+
