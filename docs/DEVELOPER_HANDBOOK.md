@@ -462,3 +462,13 @@ dig +short github.com A
 
 ---
 
+### `nslookup`
+
+**Description:** query Internet name servers interactively
+
+```bash
+nslookup google.com
+```
+
+---
+
