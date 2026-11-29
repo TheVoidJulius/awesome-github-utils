@@ -2093,3 +2093,13 @@ ldd /bin/bash
 
 ---
 
+### `strip`
+
+**Description:** discard symbols from object files to reduce binary size
+
+```bash
+strip --strip-all ./binary
+```
+
+---
+
