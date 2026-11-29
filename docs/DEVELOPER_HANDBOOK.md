@@ -613,3 +613,13 @@ sed -i 's/foo/bar/g' file.txt
 
 ---
 
+### `awk`
+
+**Description:** pattern scanning and processing language
+
+```bash
+awk '{print $1, $3}' access.log
+```
+
+---
+
