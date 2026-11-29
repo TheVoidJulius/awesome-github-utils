@@ -1533,3 +1533,13 @@ sync
 
 ---
 
+### `mount`
+
+**Description:** mount a filesystem
+
+```bash
+mount -o ro /dev/sdb1 /mnt/data
+```
+
+---
+
