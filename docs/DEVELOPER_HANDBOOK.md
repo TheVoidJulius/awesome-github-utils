@@ -4083,3 +4083,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 409 - Conflict
+
+**Meaning:** Request could not be processed because of conflict in state.
+
+---
+
