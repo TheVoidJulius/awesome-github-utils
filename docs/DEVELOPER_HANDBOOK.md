@@ -1583,3 +1583,13 @@ lsblk -f
 
 ---
 
+### `blkid`
+
+**Description:** locate/print block device attributes
+
+```bash
+blkid /dev/sda1
+```
+
+---
+
