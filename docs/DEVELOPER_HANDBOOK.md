@@ -1093,3 +1093,13 @@ paste -d',' names.txt ages.txt
 
 ---
 
+### `comm`
+
+**Description:** compare two sorted files line by line
+
+```bash
+comm -12 sortedA sortedB
+```
+
+---
+
