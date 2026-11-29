@@ -803,3 +803,13 @@ ip addr show
 
 ---
 
+### `ifconfig`
+
+**Description:** configure network interface parameters
+
+```bash
+ifconfig eth0
+```
+
+---
+
