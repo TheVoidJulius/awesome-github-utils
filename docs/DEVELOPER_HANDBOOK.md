@@ -332,3 +332,13 @@ gzip -9 database.sql
 
 ---
 
+### `gunzip`
+
+**Description:** decompress gzip compressed files
+
+```bash
+gunzip database.sql.gz
+```
+
+---
+
