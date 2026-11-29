@@ -1713,3 +1713,13 @@ lspci -tv
 
 ---
 
+### `lsusb`
+
+**Description:** list USB devices
+
+```bash
+lsusb
+```
+
+---
+
