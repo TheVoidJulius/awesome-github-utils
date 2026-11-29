@@ -633,3 +633,13 @@ cut -d',' -f1,3 users.csv
 
 ---
 
+### `sort`
+
+**Description:** sort lines of text files
+
+```bash
+sort -k2,2 -n data.txt
+```
+
+---
+
