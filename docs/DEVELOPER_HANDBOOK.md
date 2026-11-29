@@ -1953,3 +1953,13 @@ wall 'System rebooting in 5m'
 
 ---
 
+### `mesg`
+
+**Description:** control write access to your terminal
+
+```bash
+mesg y
+```
+
+---
+
