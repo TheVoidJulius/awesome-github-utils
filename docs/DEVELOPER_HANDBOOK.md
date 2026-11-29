@@ -552,3 +552,13 @@ groups
 
 ---
 
+### `alias`
+
+**Description:** define or display aliases
+
+```bash
+alias ll='ls -la'
+```
+
+---
+
