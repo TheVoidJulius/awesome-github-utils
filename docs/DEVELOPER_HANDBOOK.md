@@ -603,3 +603,13 @@ printf '%s: %d
 
 ---
 
+### `sed`
+
+**Description:** stream editor for filtering and transforming text
+
+```bash
+sed -i 's/foo/bar/g' file.txt
+```
+
+---
+
