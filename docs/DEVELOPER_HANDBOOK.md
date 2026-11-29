@@ -2389,3 +2389,13 @@ git status -s
 
 ---
 
+### `git add`
+
+**Purpose:** Stage file modifications for commit
+
+```bash
+git add -A
+```
+
+---
+
