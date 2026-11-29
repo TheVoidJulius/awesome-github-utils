@@ -2379,3 +2379,13 @@ Use pipeline combinations with `xargs` and `grep` for scalable terminal automati
 
 ---
 
+### `git status`
+
+**Purpose:** Check status of working tree and index
+
+```bash
+git status -s
+```
+
+---
+
