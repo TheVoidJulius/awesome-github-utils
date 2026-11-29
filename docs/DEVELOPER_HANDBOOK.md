@@ -2549,3 +2549,13 @@ git stash pop
 
 ---
 
+### `git log`
+
+**Purpose:** Show commit logs with graph visualization
+
+```bash
+git log --oneline --graph --decorate
+```
+
+---
+
