@@ -2133,3 +2133,13 @@ cmake -B build -S .
 
 ---
 
+### `ninja`
+
+**Description:** small build system with a focus on speed
+
+```bash
+ninja -C build
+```
+
+---
+
