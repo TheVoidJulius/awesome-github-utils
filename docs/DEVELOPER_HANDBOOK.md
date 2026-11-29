@@ -202,3 +202,13 @@ chmod 755 run.sh
 
 ---
 
+### `chown`
+
+**Description:** change file owner and group
+
+```bash
+chown -R www-data:www-data /var/www
+```
+
+---
+
