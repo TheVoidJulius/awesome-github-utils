@@ -142,3 +142,13 @@ less README.md
 
 ---
 
+### `grep`
+
+**Description:** print lines matching a pattern with line numbers
+
+```bash
+grep -rn 'TODO' src/
+```
+
+---
+
