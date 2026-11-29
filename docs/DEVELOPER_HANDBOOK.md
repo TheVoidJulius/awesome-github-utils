@@ -4077,3 +4077,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 405 - Method Not Allowed
+
+**Meaning:** Request method recognized but disabled for target resource.
+
+---
+
