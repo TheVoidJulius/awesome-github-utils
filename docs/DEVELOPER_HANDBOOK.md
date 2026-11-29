@@ -1153,3 +1153,13 @@ column -t -s',' data.csv
 
 ---
 
+### `expand`
+
+**Description:** convert tabs to spaces
+
+```bash
+expand -t 4 input.py
+```
+
+---
+
