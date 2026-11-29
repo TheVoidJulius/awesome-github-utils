@@ -1013,3 +1013,13 @@ dirname /usr/local/bin/node
 
 ---
 
+### `realpath`
+
+**Description:** print the resolved path
+
+```bash
+realpath ./symlink
+```
+
+---
+
