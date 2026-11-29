@@ -793,3 +793,13 @@ fuser 3000/tcp
 
 ---
 
+### `ip`
+
+**Description:** show / manipulate routing, network devices, and tunnels
+
+```bash
+ip addr show
+```
+
+---
+
