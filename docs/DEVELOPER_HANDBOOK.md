@@ -753,3 +753,13 @@ systemctl status nginx
 
 ---
 
+### `journalctl`
+
+**Description:** query the systemd journal
+
+```bash
+journalctl -u docker -f
+```
+
+---
+
