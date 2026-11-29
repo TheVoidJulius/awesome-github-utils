@@ -1343,3 +1343,13 @@ fg %1
 
 ---
 
+### `wait`
+
+**Description:** wait for process to change state and return status
+
+```bash
+wait $PID
+```
+
+---
+
