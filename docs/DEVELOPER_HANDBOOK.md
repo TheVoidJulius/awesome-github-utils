@@ -4059,3 +4059,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 401 - Unauthorized
+
+**Meaning:** Authentication required and failed or not provided.
+
+---
+
