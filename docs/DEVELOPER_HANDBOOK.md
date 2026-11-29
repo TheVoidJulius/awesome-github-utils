@@ -4113,3 +4113,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 503 - Service Unavailable
+
+**Meaning:** Server is currently unable to handle request due to overload.
+
+---
+
