@@ -72,3 +72,13 @@ mv old_name.txt new_name.txt
 
 ---
 
+### `rm`
+
+**Description:** remove files or directory trees
+
+```bash
+rm -rf tmp/scratch
+```
+
+---
+
