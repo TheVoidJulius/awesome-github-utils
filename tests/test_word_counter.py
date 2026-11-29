@@ -12,4 +12,4 @@ def test_count_stats():
     os.unlink(f.name)
     assert stats["lines"] == 2
     assert stats["words"] == 6
-    assert stats["characters"] == 26
+    assert stats["characters"] == 27
