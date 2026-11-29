@@ -422,3 +422,13 @@ netstat -tuln
 
 ---
 
+### `ss`
+
+**Description:** another utility to investigate sockets
+
+```bash
+ss -tulpn
+```
+
+---
+
