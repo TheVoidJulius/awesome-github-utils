@@ -623,3 +623,13 @@ awk '{print $1, $3}' access.log
 
 ---
 
+### `cut`
+
+**Description:** remove sections from each line of files
+
+```bash
+cut -d',' -f1,3 users.csv
+```
+
+---
+
