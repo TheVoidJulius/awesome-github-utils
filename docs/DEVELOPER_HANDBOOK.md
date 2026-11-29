@@ -1383,3 +1383,13 @@ clear
 
 ---
 
+### `reset`
+
+**Description:** reset terminal mode settings
+
+```bash
+reset
+```
+
+---
+
