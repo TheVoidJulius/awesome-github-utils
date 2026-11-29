@@ -1333,3 +1333,13 @@ bg %1
 
 ---
 
+### `fg`
+
+**Description:** bring suspended or background job into foreground
+
+```bash
+fg %1
+```
+
+---
+
