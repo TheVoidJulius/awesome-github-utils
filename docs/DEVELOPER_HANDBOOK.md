@@ -1773,3 +1773,13 @@ vmstat 2 5
 
 ---
 
+### `mpstat`
+
+**Description:** report processors related statistics
+
+```bash
+mpstat -P ALL 1
+```
+
+---
+
