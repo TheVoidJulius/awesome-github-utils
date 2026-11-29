@@ -1423,3 +1423,13 @@ date -u +'%Y-%m-%dT%H:%M:%SZ'
 
 ---
 
+### `time`
+
+**Description:** time a simple command or give resource usage
+
+```bash
+time python main.py
+```
+
+---
+
