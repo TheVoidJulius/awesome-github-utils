@@ -4065,3 +4065,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 403 - Forbidden
+
+**Meaning:** Server understood request but refuses to authorize it.
+
+---
+
