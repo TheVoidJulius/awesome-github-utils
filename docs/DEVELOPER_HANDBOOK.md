@@ -993,3 +993,13 @@ tree -L 2 -I 'node_modules'
 
 ---
 
+### `basename`
+
+**Description:** strip directory and suffix from filenames
+
+```bash
+basename /usr/local/bin/node
+```
+
+---
+
