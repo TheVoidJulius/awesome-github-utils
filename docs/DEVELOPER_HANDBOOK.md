@@ -673,3 +673,13 @@ diff -u fileA fileB
 
 ---
 
+### `patch`
+
+**Description:** apply a diff file to an original
+
+```bash
+patch -p1 < fix.patch
+```
+
+---
+
