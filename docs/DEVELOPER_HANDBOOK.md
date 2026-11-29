@@ -973,3 +973,13 @@ file unknown_blob
 
 ---
 
+### `stat`
+
+**Description:** display file or file system status
+
+```bash
+stat main.py
+```
+
+---
+
