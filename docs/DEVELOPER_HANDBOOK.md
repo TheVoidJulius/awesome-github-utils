@@ -1863,3 +1863,13 @@ userdel -r temp_user
 
 ---
 
+### `groupadd`
+
+**Description:** create a new group
+
+```bash
+groupadd docker
+```
+
+---
+
