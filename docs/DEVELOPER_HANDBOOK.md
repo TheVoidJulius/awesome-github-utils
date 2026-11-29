@@ -442,3 +442,13 @@ ping -c 4 8.8.8.8
 
 ---
 
+### `traceroute`
+
+**Description:** print the route packets trace to network host
+
+```bash
+traceroute github.com
+```
+
+---
+
