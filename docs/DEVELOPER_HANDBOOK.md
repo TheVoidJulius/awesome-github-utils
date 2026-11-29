@@ -1243,3 +1243,13 @@ expr 5 + 3
 
 ---
 
+### `test`
+
+**Description:** check file types and compare values
+
+```bash
+test -f .env && echo 'exists'
+```
+
+---
+
