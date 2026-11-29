@@ -1883,3 +1883,13 @@ groupdel oldgroup
 
 ---
 
+### `passwd`
+
+**Description:** change user password
+
+```bash
+passwd deploy
+```
+
+---
+
