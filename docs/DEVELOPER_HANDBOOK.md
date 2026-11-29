@@ -1393,3 +1393,13 @@ reset
 
 ---
 
+### `tput`
+
+**Description:** initialize a terminal or query terminfo database
+
+```bash
+tput bold
+```
+
+---
+
