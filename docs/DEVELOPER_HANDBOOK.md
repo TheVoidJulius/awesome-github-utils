@@ -1413,3 +1413,13 @@ cal -3
 
 ---
 
+### `date`
+
+**Description:** print or set the system date and time
+
+```bash
+date -u +'%Y-%m-%dT%H:%M:%SZ'
+```
+
+---
+
