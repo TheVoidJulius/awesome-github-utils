@@ -843,3 +843,13 @@ ufw status verbose
 
 ---
 
+### `nmap`
+
+**Description:** network exploration tool and security scanner
+
+```bash
+nmap -sV -p 80,443 target.com
+```
+
+---
+
