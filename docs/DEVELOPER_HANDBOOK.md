@@ -813,3 +813,13 @@ ifconfig eth0
 
 ---
 
+### `route`
+
+**Description:** show / manipulate the IP routing table
+
+```bash
+route -n
+```
+
+---
+
