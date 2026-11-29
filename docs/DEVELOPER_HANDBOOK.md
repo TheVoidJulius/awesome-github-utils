@@ -5529,3 +5529,13 @@ squares = list(map(lambda x: x**2, numbers))
 
 ---
 
+### Python Idiom: `filter`
+
+**Description:** Construct iterator from elements of iterable for which function returns true
+
+```python
+evens = list(filter(lambda x: x % 2 == 0, numbers))
+```
+
+---
+
