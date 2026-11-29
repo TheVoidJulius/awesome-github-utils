@@ -1843,3 +1843,13 @@ useradd -m -s /bin/bash deploy
 
 ---
 
+### `usermod`
+
+**Description:** modify a user account
+
+```bash
+usermod -aG sudo deploy
+```
+
+---
+
