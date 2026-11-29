@@ -1553,3 +1553,13 @@ umount /mnt/data
 
 ---
 
+### `fdisk`
+
+**Description:** manipulate disk partition table
+
+```bash
+fdisk -l
+```
+
+---
+
