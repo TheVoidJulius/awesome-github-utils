@@ -913,3 +913,13 @@ echo -n 'hello' | base64
 
 ---
 
+### `md5sum`
+
+**Description:** compute and check MD5 message digest
+
+```bash
+md5sum release.zip
+```
+
+---
+
