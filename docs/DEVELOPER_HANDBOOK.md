@@ -1923,3 +1923,13 @@ visudo
 
 ---
 
+### `last`
+
+**Description:** show a listing of last logged in users
+
+```bash
+last -n 10
+```
+
+---
+
