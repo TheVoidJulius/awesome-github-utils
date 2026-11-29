@@ -482,3 +482,13 @@ host -t mx example.com
 
 ---
 
+### `uname`
+
+**Description:** print system information and kernel release
+
+```bash
+uname -a
+```
+
+---
+
