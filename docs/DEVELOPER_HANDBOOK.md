@@ -663,3 +663,13 @@ wc -l main.py
 
 ---
 
+### `diff`
+
+**Description:** compare files line by line
+
+```bash
+diff -u fileA fileB
+```
+
+---
+
