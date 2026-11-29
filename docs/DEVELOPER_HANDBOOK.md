@@ -3453,3 +3453,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### Git Best Practice #160
+
+Always write atomic, well-described commits adhering to Conventional Commits standard.
+
+---
+
