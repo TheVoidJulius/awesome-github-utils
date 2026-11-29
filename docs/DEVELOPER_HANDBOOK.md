@@ -272,3 +272,13 @@ htop
 
 ---
 
+### `ps`
+
+**Description:** report a snapshot of the current processes
+
+```bash
+ps aux | grep node
+```
+
+---
+
