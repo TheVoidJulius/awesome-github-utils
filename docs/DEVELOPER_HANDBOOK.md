@@ -42,3 +42,13 @@ mkdir -p src/components
 
 ---
 
+### `rmdir`
+
+**Description:** remove empty directories
+
+```bash
+rmdir build/cache
+```
+
+---
+
