@@ -352,3 +352,13 @@ zip -r backup.zip .
 
 ---
 
+### `unzip`
+
+**Description:** list, test and extract compressed files in a ZIP archive
+
+```bash
+unzip bundle.zip
+```
+
+---
+
