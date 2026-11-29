@@ -923,3 +923,13 @@ md5sum release.zip
 
 ---
 
+### `sha256sum`
+
+**Description:** compute and check SHA256 message digest
+
+```bash
+sha256sum release.zip
+```
+
+---
+
