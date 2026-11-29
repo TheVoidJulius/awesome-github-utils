@@ -1763,3 +1763,13 @@ iostat -xz 1 5
 
 ---
 
+### `vmstat`
+
+**Description:** report virtual memory statistics
+
+```bash
+vmstat 2 5
+```
+
+---
+
