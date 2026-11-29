@@ -1963,3 +1963,13 @@ mesg y
 
 ---
 
+### `mail`
+
+**Description:** send and read mail from terminal
+
+```bash
+mail -s 'Alert' admin@example.com
+```
+
+---
+
