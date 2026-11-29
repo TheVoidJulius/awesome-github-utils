@@ -4917,3 +4917,9 @@ Ensure idempotent operations are preserved across PUT and DELETE specifications.
 
 ---
 
+### REST Principle #154
+
+Ensure idempotent operations are preserved across PUT and DELETE specifications.
+
+---
+
