@@ -1123,3 +1123,13 @@ fold -w 80 doc.txt
 
 ---
 
+### `fmt`
+
+**Description:** simple optimal text formatter
+
+```bash
+fmt -w 72 paragraph.txt
+```
+
+---
+
