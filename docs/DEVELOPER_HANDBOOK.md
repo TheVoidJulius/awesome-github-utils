@@ -2113,3 +2113,13 @@ ar rcs libutil.a helper.o
 
 ---
 
+### `make`
+
+**Description:** GNU make utility to maintain groups of programs
+
+```bash
+make -j4 build
+```
+
+---
+
