@@ -3999,3 +3999,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 100 - Continue
+
+**Meaning:** Server received initial request headers, client should proceed.
+
+---
+
