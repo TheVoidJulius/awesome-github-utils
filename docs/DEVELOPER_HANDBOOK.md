@@ -2063,3 +2063,13 @@ nm -D libmath.so
 
 ---
 
+### `objdump`
+
+**Description:** display information from object files
+
+```bash
+objdump -d ./main
+```
+
+---
+
