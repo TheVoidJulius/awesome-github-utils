@@ -582,3 +582,13 @@ env | grep PATH
 
 ---
 
+### `echo`
+
+**Description:** display a line of text or variable
+
+```bash
+echo $SHELL
+```
+
+---
+
