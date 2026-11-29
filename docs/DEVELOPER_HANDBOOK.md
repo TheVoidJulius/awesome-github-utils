@@ -1653,3 +1653,13 @@ swapoff -a
 
 ---
 
+### `sysctl`
+
+**Description:** configure kernel parameters at runtime
+
+```bash
+sysctl -p
+```
+
+---
+
