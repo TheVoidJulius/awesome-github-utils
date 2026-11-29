@@ -1433,3 +1433,13 @@ time python main.py
 
 ---
 
+### `envsubst`
+
+**Description:** substitutes environment variables in shell format strings
+
+```bash
+envsubst < template.conf > out.conf
+```
+
+---
+
