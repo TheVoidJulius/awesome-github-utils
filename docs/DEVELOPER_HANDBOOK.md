@@ -4053,3 +4053,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 400 - Bad Request
+
+**Meaning:** Server cannot process request due to client syntax error.
+
+---
+
