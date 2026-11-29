@@ -2639,3 +2639,13 @@ git bisect start; git bisect bad
 
 ---
 
+### `git reflog`
+
+**Purpose:** Manage reflog information and recovery points
+
+```bash
+git reflog
+```
+
+---
+
