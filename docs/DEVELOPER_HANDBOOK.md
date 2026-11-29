@@ -1293,3 +1293,13 @@ timeout 10s curl http://slow.com
 
 ---
 
+### `nohup`
+
+**Description:** run a command immune to hangups, with output to a non-tty
+
+```bash
+nohup python server.py &
+```
+
+---
+
