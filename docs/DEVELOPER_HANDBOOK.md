@@ -302,3 +302,13 @@ killall python
 
 ---
 
+### `pkill`
+
+**Description:** signal processes based on name and attributes
+
+```bash
+pkill -f 'worker'
+```
+
+---
+
