@@ -5539,3 +5539,13 @@ evens = list(filter(lambda x: x % 2 == 0, numbers))
 
 ---
 
+### Python Idiom: `sorted`
+
+**Description:** Return new sorted list from items in iterable
+
+```python
+sorted(data, key=lambda x: x['score'], reverse=True)
+```
+
+---
+
