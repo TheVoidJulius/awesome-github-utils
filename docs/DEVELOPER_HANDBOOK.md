@@ -2123,3 +2123,13 @@ make -j4 build
 
 ---
 
+### `cmake`
+
+**Description:** cross-platform, open-source build system generator
+
+```bash
+cmake -B build -S .
+```
+
+---
+
