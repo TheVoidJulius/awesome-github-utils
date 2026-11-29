@@ -2629,3 +2629,13 @@ git config --global user.name 'Name'
 
 ---
 
+### `git bisect`
+
+**Purpose:** Use binary search to find the commit that introduced a bug
+
+```bash
+git bisect start; git bisect bad
+```
+
+---
+
