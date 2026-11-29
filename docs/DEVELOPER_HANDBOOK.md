@@ -1893,3 +1893,13 @@ passwd deploy
 
 ---
 
+### `sudo`
+
+**Description:** execute a command as another user
+
+```bash
+sudo -u postgres psql
+```
+
+---
+
