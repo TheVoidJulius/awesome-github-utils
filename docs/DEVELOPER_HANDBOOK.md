@@ -983,3 +983,13 @@ stat main.py
 
 ---
 
+### `tree`
+
+**Description:** list contents of directories in a tree-like format
+
+```bash
+tree -L 2 -I 'node_modules'
+```
+
+---
+
