@@ -2083,3 +2083,13 @@ readelf -h ./binary
 
 ---
 
+### `ldd`
+
+**Description:** print shared object dependencies
+
+```bash
+ldd /bin/bash
+```
+
+---
+
