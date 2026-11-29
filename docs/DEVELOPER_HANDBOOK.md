@@ -2429,3 +2429,13 @@ git pull --rebase origin main
 
 ---
 
+### `git fetch`
+
+**Purpose:** Download objects and refs from another repository
+
+```bash
+git fetch --all --prune
+```
+
+---
+
