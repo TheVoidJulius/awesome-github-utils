@@ -1783,3 +1783,13 @@ mpstat -P ALL 1
 
 ---
 
+### `sar`
+
+**Description:** collect, report, or save system activity information
+
+```bash
+sar -u 1 3
+```
+
+---
+
