@@ -2569,3 +2569,13 @@ git diff --cached
 
 ---
 
+### `git blame`
+
+**Purpose:** Show what revision and author last modified each line
+
+```bash
+git blame -L 10,25 file.py
+```
+
+---
+
