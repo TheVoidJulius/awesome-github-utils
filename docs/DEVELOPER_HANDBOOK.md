@@ -4089,3 +4089,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 422 - Unprocessable Entity
+
+**Meaning:** Semantic errors in request payload preventing processing.
+
+---
+
