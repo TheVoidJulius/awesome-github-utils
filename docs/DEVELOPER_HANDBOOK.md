@@ -1983,3 +1983,13 @@ nc -zv 127.0.0.1 80
 
 ---
 
+### `socat`
+
+**Description:** multipurpose relay for bidirectional data transfer
+
+```bash
+socat TCP-LISTEN:8080,fork TCP:remote:80
+```
+
+---
+
