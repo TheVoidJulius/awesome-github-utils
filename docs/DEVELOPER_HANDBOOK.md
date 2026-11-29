@@ -62,3 +62,13 @@ cp -r assets/ dist/assets/
 
 ---
 
+### `mv`
+
+**Description:** move or rename files safely
+
+```bash
+mv old_name.txt new_name.txt
+```
+
+---
+
