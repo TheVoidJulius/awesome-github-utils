@@ -342,3 +342,13 @@ gunzip database.sql.gz
 
 ---
 
+### `zip`
+
+**Description:** package and compress files into zip format
+
+```bash
+zip -r backup.zip .
+```
+
+---
+
