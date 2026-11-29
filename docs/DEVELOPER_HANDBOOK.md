@@ -2509,3 +2509,13 @@ git reset --soft HEAD~1
 
 ---
 
+### `git revert`
+
+**Purpose:** Revert some existing commits with new inverse commit
+
+```bash
+git revert HEAD
+```
+
+---
+
