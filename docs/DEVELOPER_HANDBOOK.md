@@ -1723,3 +1723,13 @@ lsusb
 
 ---
 
+### `lscpu`
+
+**Description:** display information about the CPU architecture
+
+```bash
+lscpu
+```
+
+---
+
