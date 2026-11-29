@@ -2449,3 +2449,13 @@ git branch -vva
 
 ---
 
+### `git checkout`
+
+**Purpose:** Switch branches or restore working tree files
+
+```bash
+git checkout -b feature/xyz
+```
+
+---
+
