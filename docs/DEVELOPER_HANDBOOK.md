@@ -242,3 +242,13 @@ du -sh node_modules/
 
 ---
 
+### `free`
+
+**Description:** display amount of free and used memory in system
+
+```bash
+free -m
+```
+
+---
+
