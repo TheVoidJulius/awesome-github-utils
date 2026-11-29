@@ -1683,3 +1683,13 @@ lsmod
 
 ---
 
+### `rmmod`
+
+**Description:** simple program to remove a module from the Linux Kernel
+
+```bash
+rmmod unwanted_mod
+```
+
+---
+
