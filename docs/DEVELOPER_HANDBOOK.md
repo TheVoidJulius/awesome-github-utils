@@ -1813,3 +1813,13 @@ nicstat 1
 
 ---
 
+### `ipcs`
+
+**Description:** show information on IPC facilities
+
+```bash
+ipcs -m
+```
+
+---
+
