@@ -1593,3 +1593,13 @@ blkid /dev/sda1
 
 ---
 
+### `mkfs`
+
+**Description:** build a Linux filesystem
+
+```bash
+mkfs.ext4 /dev/sdb1
+```
+
+---
+
