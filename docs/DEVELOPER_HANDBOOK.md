@@ -2679,3 +2679,9 @@ git archive --format=zip HEAD > release.zip
 
 ---
 
+### Git Best Practice #31
+
+Always write atomic, well-described commits adhering to Conventional Commits standard.
+
+---
+
