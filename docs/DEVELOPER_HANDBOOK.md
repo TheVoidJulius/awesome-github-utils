@@ -903,3 +903,13 @@ gdb --args ./binary arg1
 
 ---
 
+### `base64`
+
+**Description:** base64 encode/decode data and print to standard output
+
+```bash
+echo -n 'hello' | base64
+```
+
+---
+
