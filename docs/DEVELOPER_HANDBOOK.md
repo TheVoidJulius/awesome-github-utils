@@ -1043,3 +1043,13 @@ ln -s /target /symlink
 
 ---
 
+### `unlink`
+
+**Description:** call the unlink function to remove the specified file
+
+```bash
+unlink stale_link
+```
+
+---
+
