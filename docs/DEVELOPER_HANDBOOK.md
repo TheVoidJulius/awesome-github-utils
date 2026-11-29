@@ -933,3 +933,13 @@ sha256sum release.zip
 
 ---
 
+### `shasum`
+
+**Description:** print or check SHA checksums
+
+```bash
+shasum -a 512 image.iso
+```
+
+---
+
