@@ -1003,3 +1003,13 @@ basename /usr/local/bin/node
 
 ---
 
+### `dirname`
+
+**Description:** strip last component from file name
+
+```bash
+dirname /usr/local/bin/node
+```
+
+---
+
