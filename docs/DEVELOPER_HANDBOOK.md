@@ -192,3 +192,13 @@ whereis git
 
 ---
 
+### `chmod`
+
+**Description:** change file mode bits for owner and group
+
+```bash
+chmod 755 run.sh
+```
+
+---
+
