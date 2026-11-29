@@ -1303,3 +1303,13 @@ nohup python server.py &
 
 ---
 
+### `disown`
+
+**Description:** remove a job from current shell session table
+
+```bash
+python server.py & disown
+```
+
+---
+
