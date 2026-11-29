@@ -2183,3 +2183,13 @@ as -o out.o in.s
 
 ---
 
+### `ld`
+
+**Description:** the GNU linker
+
+```bash
+ld -o output /lib/crt0.o hello.o -lc
+```
+
+---
+
