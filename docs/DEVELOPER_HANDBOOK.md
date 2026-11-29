@@ -1323,3 +1323,13 @@ jobs -l
 
 ---
 
+### `bg`
+
+**Description:** resume suspended jobs in the background
+
+```bash
+bg %1
+```
+
+---
+
