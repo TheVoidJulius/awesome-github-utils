@@ -1023,3 +1023,13 @@ realpath ./symlink
 
 ---
 
+### `readlink`
+
+**Description:** print resolved symbolic links or canonical file names
+
+```bash
+readlink -f link
+```
+
+---
+
