@@ -1273,3 +1273,13 @@ false
 
 ---
 
+### `sleep`
+
+**Description:** delay for a specified amount of time
+
+```bash
+sleep 2
+```
+
+---
+
