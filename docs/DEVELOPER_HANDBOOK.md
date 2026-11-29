@@ -4071,3 +4071,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 404 - Not Found
+
+**Meaning:** Origin server did not find a current representation for target.
+
+---
+
