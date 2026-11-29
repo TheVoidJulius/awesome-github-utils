@@ -1033,3 +1033,13 @@ readlink -f link
 
 ---
 
+### `ln`
+
+**Description:** make links between files (symbolic or hard)
+
+```bash
+ln -s /target /symlink
+```
+
+---
+
