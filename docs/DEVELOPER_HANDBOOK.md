@@ -2193,3 +2193,9 @@ ld -o output /lib/crt0.o hello.o -lc
 
 ---
 
+### Shell Tip #220
+
+Use pipeline combinations with `xargs` and `grep` for scalable terminal automation.
+
+---
+
