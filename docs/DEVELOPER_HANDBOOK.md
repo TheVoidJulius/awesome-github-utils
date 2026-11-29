@@ -1163,3 +1163,13 @@ expand -t 4 input.py
 
 ---
 
+### `unexpand`
+
+**Description:** convert spaces to tabs
+
+```bash
+unexpand -t 4 input.py
+```
+
+---
+
