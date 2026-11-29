@@ -1403,3 +1403,13 @@ tput bold
 
 ---
 
+### `cal`
+
+**Description:** display a calendar
+
+```bash
+cal -3
+```
+
+---
+
