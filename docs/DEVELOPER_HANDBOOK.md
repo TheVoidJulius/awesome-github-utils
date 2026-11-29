@@ -2659,3 +2659,13 @@ git submodule update --init --recursive
 
 ---
 
+### `git worktree`
+
+**Purpose:** Manage multiple working trees attached to same repo
+
+```bash
+git worktree add ../feature-branch feature
+```
+
+---
+
