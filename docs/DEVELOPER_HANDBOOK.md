@@ -5549,3 +5549,13 @@ sorted(data, key=lambda x: x['score'], reverse=True)
 
 ---
 
+### Python Idiom: `any`
+
+**Description:** Return True if any element of iterable is true
+
+```python
+if any(x > 10 for x in items): do_something()
+```
+
+---
+
