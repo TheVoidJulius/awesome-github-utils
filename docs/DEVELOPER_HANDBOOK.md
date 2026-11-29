@@ -1873,3 +1873,13 @@ groupadd docker
 
 ---
 
+### `groupdel`
+
+**Description:** delete a group
+
+```bash
+groupdel oldgroup
+```
+
+---
+
