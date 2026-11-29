@@ -212,3 +212,13 @@ chown -R www-data:www-data /var/www
 
 ---
 
+### `chgrp`
+
+**Description:** change group ownership of files
+
+```bash
+chgrp developers script.py
+```
+
+---
+
