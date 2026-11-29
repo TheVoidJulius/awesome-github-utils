@@ -2489,3 +2489,13 @@ git merge --no-ff feature
 
 ---
 
+### `git rebase`
+
+**Purpose:** Reapply commits on top of another base tip
+
+```bash
+git rebase -i HEAD~5
+```
+
+---
+
