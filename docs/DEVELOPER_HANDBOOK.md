@@ -522,3 +522,13 @@ w
 
 ---
 
+### `whoami`
+
+**Description:** print effective userid
+
+```bash
+whoami
+```
+
+---
+
