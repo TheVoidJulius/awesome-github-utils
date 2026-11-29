@@ -1743,3 +1743,13 @@ lshw -short
 
 ---
 
+### `dmidecode`
+
+**Description:** DMI table decoder for motherboard BIOS information
+
+```bash
+dmidecode -t bios
+```
+
+---
+
