@@ -1613,3 +1613,13 @@ fsck -y /dev/sdb1
 
 ---
 
+### `dd`
+
+**Description:** convert and copy a file with block sizes
+
+```bash
+dd if=/dev/zero of=swap bs=1M count=1024
+```
+
+---
+
