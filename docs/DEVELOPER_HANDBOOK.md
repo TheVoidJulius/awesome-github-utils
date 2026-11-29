@@ -382,3 +382,13 @@ wget -c https://example.com/data.tar.gz
 
 ---
 
+### `ssh`
+
+**Description:** OpenSSH remote login client
+
+```bash
+ssh user@remote.host.com
+```
+
+---
+
