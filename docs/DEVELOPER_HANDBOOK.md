@@ -2599,3 +2599,13 @@ git tag -a v1.0.0 -m 'Release v1.0.0'
 
 ---
 
+### `git clean`
+
+**Purpose:** Remove untracked files from the working tree
+
+```bash
+git clean -fd
+```
+
+---
+
