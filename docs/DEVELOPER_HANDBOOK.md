@@ -262,3 +262,13 @@ top -b -n 1
 
 ---
 
+### `htop`
+
+**Description:** interactive process viewer and system monitor
+
+```bash
+htop
+```
+
+---
+
