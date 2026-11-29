@@ -1903,3 +1903,13 @@ sudo -u postgres psql
 
 ---
 
+### `su`
+
+**Description:** run a command with substitute user and group ID
+
+```bash
+su - deploy
+```
+
+---
+
