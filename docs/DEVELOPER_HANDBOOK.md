@@ -1543,3 +1543,13 @@ mount -o ro /dev/sdb1 /mnt/data
 
 ---
 
+### `umount`
+
+**Description:** unmount filesystems
+
+```bash
+umount /mnt/data
+```
+
+---
+
