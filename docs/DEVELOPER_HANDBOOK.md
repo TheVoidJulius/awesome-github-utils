@@ -322,3 +322,13 @@ tar -czvf archive.tar.gz src/
 
 ---
 
+### `gzip`
+
+**Description:** compress files using LZ77 algorithm
+
+```bash
+gzip -9 database.sql
+```
+
+---
+
