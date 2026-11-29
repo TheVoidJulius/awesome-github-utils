@@ -172,3 +172,13 @@ locate nginx.conf
 
 ---
 
+### `which`
+
+**Description:** locate a command in user PATH
+
+```bash
+which python3
+```
+
+---
+
