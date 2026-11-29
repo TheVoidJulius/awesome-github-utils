@@ -883,3 +883,13 @@ ltrace ./binary
 
 ---
 
+### `valgrind`
+
+**Description:** a suite of tools for debugging and profiling programs
+
+```bash
+valgrind --leak-check=full ./app
+```
+
+---
+
