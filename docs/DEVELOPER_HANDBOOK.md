@@ -1793,3 +1793,13 @@ sar -u 1 3
 
 ---
 
+### `pidstat`
+
+**Description:** report statistics for Linux tasks
+
+```bash
+pidstat -u 1
+```
+
+---
+
