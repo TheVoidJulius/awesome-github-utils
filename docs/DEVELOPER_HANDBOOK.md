@@ -1643,3 +1643,13 @@ swapon /swapfile
 
 ---
 
+### `swapoff`
+
+**Description:** disable devices and files for paging and swapping
+
+```bash
+swapoff -a
+```
+
+---
+
