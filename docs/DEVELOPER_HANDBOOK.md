@@ -4107,3 +4107,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 502 - Bad Gateway
+
+**Meaning:** Gateway or proxy received invalid response from inbound server.
+
+---
+
