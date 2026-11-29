@@ -2669,3 +2669,13 @@ git worktree add ../feature-branch feature
 
 ---
 
+### `git archive`
+
+**Purpose:** Create an archive of files from a named tree
+
+```bash
+git archive --format=zip HEAD > release.zip
+```
+
+---
+
