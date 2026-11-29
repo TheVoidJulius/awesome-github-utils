@@ -2013,3 +2013,13 @@ logcat *:E
 
 ---
 
+### `xxd`
+
+**Description:** make a hexdump or do the reverse
+
+```bash
+echo 'test' | xxd
+```
+
+---
+
