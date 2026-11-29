@@ -6812,3 +6812,9 @@ Utilize dictionary-based hash maps for amortized O(1) lookup performance.
 
 ---
 
+### Algorithm Pattern #213
+
+Utilize dictionary-based hash maps for amortized O(1) lookup performance.
+
+---
+
