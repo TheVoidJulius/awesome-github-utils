@@ -1253,3 +1253,13 @@ test -f .env && echo 'exists'
 
 ---
 
+### `true`
+
+**Description:** do nothing, successfully
+
+```bash
+true
+```
+
+---
+
