@@ -502,3 +502,13 @@ hostname -I
 
 ---
 
+### `uptime`
+
+**Description:** tell how long the system has been running
+
+```bash
+uptime
+```
+
+---
+
