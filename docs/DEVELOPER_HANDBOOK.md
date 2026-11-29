@@ -122,3 +122,13 @@ head -n 50 data.csv
 
 ---
 
+### `tail`
+
+**Description:** output the last part of files
+
+```bash
+tail -f /var/log/syslog
+```
+
+---
+
