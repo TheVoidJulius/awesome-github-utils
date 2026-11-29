@@ -2559,3 +2559,13 @@ git log --oneline --graph --decorate
 
 ---
 
+### `git diff`
+
+**Purpose:** Show changes between commits, commit and working tree
+
+```bash
+git diff --cached
+```
+
+---
+
