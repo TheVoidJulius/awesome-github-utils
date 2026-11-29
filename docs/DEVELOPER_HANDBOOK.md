@@ -2033,3 +2033,13 @@ hexdump -C binary.dat
 
 ---
 
+### `od`
+
+**Description:** dump files in octal and other formats
+
+```bash
+od -c text.txt
+```
+
+---
+
