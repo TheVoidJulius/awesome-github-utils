@@ -783,3 +783,13 @@ lsof -i :8080
 
 ---
 
+### `fuser`
+
+**Description:** identify processes using files or sockets
+
+```bash
+fuser 3000/tcp
+```
+
+---
+
