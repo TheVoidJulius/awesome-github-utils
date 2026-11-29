@@ -1993,3 +1993,13 @@ socat TCP-LISTEN:8080,fork TCP:remote:80
 
 ---
 
+### `rsyslog`
+
+**Description:** rocket-fast system for log processing
+
+```bash
+systemctl status rsyslog
+```
+
+---
+
