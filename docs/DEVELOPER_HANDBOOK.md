@@ -1373,3 +1373,13 @@ tmux new -s session_name
 
 ---
 
+### `clear`
+
+**Description:** clear the terminal screen
+
+```bash
+clear
+```
+
+---
+
