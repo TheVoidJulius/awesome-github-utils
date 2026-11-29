@@ -252,3 +252,13 @@ free -m
 
 ---
 
+### `top`
+
+**Description:** display dynamic real-time view of system processes
+
+```bash
+top -b -n 1
+```
+
+---
+
