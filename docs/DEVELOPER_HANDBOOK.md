@@ -92,3 +92,13 @@ touch .env.local
 
 ---
 
+### `cat`
+
+**Description:** concatenate files and print on standard output
+
+```bash
+cat header.txt body.txt
+```
+
+---
+
