@@ -392,3 +392,13 @@ ssh user@remote.host.com
 
 ---
 
+### `scp`
+
+**Description:** secure copy over SSH
+
+```bash
+scp -r dist/ user@server:/var/www/
+```
+
+---
+
