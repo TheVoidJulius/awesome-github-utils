@@ -1463,3 +1463,13 @@ yq '.version' docker-compose.yml
 
 ---
 
+### `htpasswd`
+
+**Description:** manage user files for basic HTTP authentication
+
+```bash
+htpasswd -c .htpasswd admin
+```
+
+---
+
