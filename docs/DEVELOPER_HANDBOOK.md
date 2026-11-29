@@ -763,3 +763,13 @@ journalctl -u docker -f
 
 ---
 
+### `dmesg`
+
+**Description:** print or control the kernel ring buffer
+
+```bash
+dmesg -T | grep error
+```
+
+---
+
