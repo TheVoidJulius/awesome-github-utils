@@ -733,3 +733,13 @@ crontab -e
 
 ---
 
+### `at`
+
+**Description:** queue jobs for later execution
+
+```bash
+echo 'sh backup.sh' | at 02:00
+```
+
+---
+
