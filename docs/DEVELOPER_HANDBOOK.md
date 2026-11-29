@@ -2619,3 +2619,13 @@ git remote -v
 
 ---
 
+### `git config`
+
+**Purpose:** Get and set repository or global options
+
+```bash
+git config --global user.name 'Name'
+```
+
+---
+
