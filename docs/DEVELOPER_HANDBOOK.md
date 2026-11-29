@@ -4119,3 +4119,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 504 - Gateway Timeout
+
+**Meaning:** Gateway server did not receive timely response from upstream.
+
+---
+
