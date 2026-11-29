@@ -12,3 +12,13 @@ ls -la --color=auto
 
 ---
 
+### `cd`
+
+**Description:** change current working directory
+
+```bash
+cd /var/log
+```
+
+---
+
