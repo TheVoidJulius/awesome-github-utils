@@ -1693,3 +1693,13 @@ rmmod unwanted_mod
 
 ---
 
+### `insmod`
+
+**Description:** simple program to insert a module into the Linux Kernel
+
+```bash
+insmod driver.ko
+```
+
+---
+
