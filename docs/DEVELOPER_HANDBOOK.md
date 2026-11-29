@@ -472,3 +472,13 @@ nslookup google.com
 
 ---
 
+### `host`
+
+**Description:** DNS lookup utility
+
+```bash
+host -t mx example.com
+```
+
+---
+
