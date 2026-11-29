@@ -32,3 +32,13 @@ pwd
 
 ---
 
+### `mkdir`
+
+**Description:** make directories with parent flag
+
+```bash
+mkdir -p src/components
+```
+
+---
+
