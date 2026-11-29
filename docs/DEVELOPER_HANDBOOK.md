@@ -2499,3 +2499,13 @@ git rebase -i HEAD~5
 
 ---
 
+### `git reset`
+
+**Purpose:** Reset current HEAD to the specified state
+
+```bash
+git reset --soft HEAD~1
+```
+
+---
+
