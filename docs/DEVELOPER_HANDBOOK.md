@@ -713,3 +713,13 @@ history | grep docker
 
 ---
 
+### `watch`
+
+**Description:** execute a program periodically, showing output fullscreen
+
+```bash
+watch -n 1 'nvidia-smi'
+```
+
+---
+
