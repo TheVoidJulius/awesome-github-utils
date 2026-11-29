@@ -4047,3 +4047,9 @@ Always write atomic, well-described commits adhering to Conventional Commits sta
 
 ---
 
+### HTTP 304 - Not Modified
+
+**Meaning:** Resource has not been modified since version specified in headers.
+
+---
+
