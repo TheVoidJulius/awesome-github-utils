@@ -512,3 +512,13 @@ uptime
 
 ---
 
+### `w`
+
+**Description:** show who is logged on and what they are doing
+
+```bash
+w
+```
+
+---
+
