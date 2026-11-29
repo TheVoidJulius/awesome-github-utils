@@ -1073,3 +1073,13 @@ csplit text.txt '/^Chapter/' '{*}'
 
 ---
 
+### `join`
+
+**Description:** join lines of two files on a common field
+
+```bash
+join -t',' file1.csv file2.csv
+```
+
+---
+
