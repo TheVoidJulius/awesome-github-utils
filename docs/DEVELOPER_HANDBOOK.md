@@ -1223,3 +1223,13 @@ factor 2026
 
 ---
 
+### `bc`
+
+**Description:** an arbitrary precision calculator language
+
+```bash
+echo 'scale=4; 22/7' | bc
+```
+
+---
+
