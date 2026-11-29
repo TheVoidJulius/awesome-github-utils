@@ -52,3 +52,13 @@ rmdir build/cache
 
 ---
 
+### `cp`
+
+**Description:** copy files and directories recursively
+
+```bash
+cp -r assets/ dist/assets/
+```
+
+---
+
