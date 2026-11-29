@@ -402,3 +402,13 @@ scp -r dist/ user@server:/var/www/
 
 ---
 
+### `rsync`
+
+**Description:** fast, versatile, remote and local file copying tool
+
+```bash
+rsync -avz --progress src/ dest/
+```
+
+---
+
