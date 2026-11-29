@@ -232,3 +232,13 @@ df -h
 
 ---
 
+### `du`
+
+**Description:** estimate file space usage per directory
+
+```bash
+du -sh node_modules/
+```
+
+---
+
