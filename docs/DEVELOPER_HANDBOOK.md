@@ -5582,3 +5582,15 @@ class User:
 
 ---
 
+### Python Idiom: `contextmanager`
+
+**Description:** Create context managers using generator syntax
+
+```python
+@contextmanager
+def timer():
+    t = time.time(); yield; print(time.time() - t)
+```
+
+---
+
