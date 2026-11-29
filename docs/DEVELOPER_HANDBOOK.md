@@ -372,3 +372,13 @@ curl -sSL https://api.github.com
 
 ---
 
+### `wget`
+
+**Description:** the non-interactive network downloader
+
+```bash
+wget -c https://example.com/data.tar.gz
+```
+
+---
+
