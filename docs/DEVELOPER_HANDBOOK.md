@@ -152,3 +152,13 @@ grep -rn 'TODO' src/
 
 ---
 
+### `find`
+
+**Description:** search for files in a directory hierarchy
+
+```bash
+find . -type f -name '*.py'
+```
+
+---
+
