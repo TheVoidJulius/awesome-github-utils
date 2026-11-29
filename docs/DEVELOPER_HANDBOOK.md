@@ -1703,3 +1703,13 @@ insmod driver.ko
 
 ---
 
+### `lspci`
+
+**Description:** list all PCI devices
+
+```bash
+lspci -tv
+```
+
+---
+
