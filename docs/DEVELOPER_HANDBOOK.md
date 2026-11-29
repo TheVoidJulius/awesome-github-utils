@@ -362,3 +362,13 @@ unzip bundle.zip
 
 ---
 
+### `curl`
+
+**Description:** transfer data from or to a server using URLs
+
+```bash
+curl -sSL https://api.github.com
+```
+
+---
+
