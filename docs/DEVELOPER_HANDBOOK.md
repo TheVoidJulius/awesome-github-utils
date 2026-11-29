@@ -432,3 +432,13 @@ ss -tulpn
 
 ---
 
+### `ping`
+
+**Description:** send ICMP ECHO_REQUEST to network hosts
+
+```bash
+ping -c 4 8.8.8.8
+```
+
+---
+
