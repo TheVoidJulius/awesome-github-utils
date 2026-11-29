@@ -542,3 +542,13 @@ id
 
 ---
 
+### `groups`
+
+**Description:** print the groups a user is in
+
+```bash
+groups
+```
+
+---
+
